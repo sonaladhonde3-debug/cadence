@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Midsummer Night's Dream | Playbill</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <style>
+    :root {
+      --forest-dark: #0f1f0f;
+      --forest-deep: #0a1a0a;
+      --gold: #d4af37;
+      --magic-purple: #2e0854;
+    }
+
+    body {
+      font-family: 'Times New Roman', serif;
+      background-color: var(--forest-dark);
+      color: #f8f9fa;
+    }
+
+    h1,
+    h2,
+    h3,
+    .navbar-brand {
+      font-family: 'Times New Roman', serif;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    /* HERO SECTION - Premium Aesthetic */
+    .hero {
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2) 0%, rgba(10, 26, 10, 0.95) 100%), url('magic_forest.png') no-repeat center 20%;
+      background-size: cover;
+      background-attachment: fixed; /* Parallax effect */
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    /* Premium Micro-Animations */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-content {
+      animation: fadeInUp 1.5s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+      text-shadow: 0 5px 20px rgba(0, 0, 0, 0.9);
+    }
+    
+    .hero-content .display-2 {
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    /* CAROUSEL - Placeholder blocks to visualize scenes */
+    .scene-placeholder {
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 15px;
+      border: 2px dashed var(--gold);
+      margin-bottom: 50px;
+    }
+
+    .bg-scene-1 {
+      background: url('image copy.png') no-repeat center center;
+      background-size: cover;
+    }
+
+    .bg-scene-mid {
+      background: url('image.png') no-repeat center center;
+      background-size: cover;
+    }
+
+    .bg-scene-2 {
+      background: url('image copy 2.png') no-repeat center center;
+      background-size: cover;
+    }
+
+    /* ACCORDION CUSTOMIZATION */
+    .accordion-item {
+      background-color: transparent;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      margin-bottom: 10px;
+    }
+
+    .accordion-button {
+      background-color: #122212;
+      color: var(--gold);
+      font-family: 'Times New Roman', serif;
+    }
+
+    .accordion-button:not(.collapsed) {
+      background-color: var(--gold);
+      color: black;
+    }
+
+    .accordion-body {
+      color: #ccc;
+      background-color: rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-gold {
+      border: 2px solid var(--gold);
+      color: var(--gold);
+      transition: all 0.3s;
+    }
+
+    .btn-gold:hover {
+      background-color: var(--gold);
+      color: black;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav id="mainNav" class="navbar fixed-top bg-transparent px-4 py-2 d-flex justify-content-between align-items-center"
+    style="transition: transform 0.3s ease;">
+    <!-- Left: Brand -->
+    <div class="d-flex gap-3">
+      <a class="navbar-brand fs-2" href="#" style="letter-spacing: 2px;">Cadence</a>
+    </div>
+
+    <!-- Right: Book Tickets & Login -->
+    <div class="d-flex gap-3">
+      <a href="#" class="btn btn-gold btn-sm text-uppercase">Book Tickets</a>
+      <a href="login.html" class="btn btn-outline-light btn-sm text-uppercase">Sign In / Sign Up</a>
+    </div>
+  </nav>
+
+
+
+  <header class="hero">
+    <div class="container hero-content">
+      <h1 class="display-2 mb-3">A Midsummer Night's Dream</h1>
+      <p class="lead mb-4 fs-3 text-white" style="text-shadow: 0 2px 10px rgba(212, 175, 55, 0.5);">A Tale of Mischief, Magic, and Moonlight</p>
+      <div class="d-flex justify-content-center gap-4 mt-4">
+        <a href="#cast" class="btn btn-gold btn-lg px-5 py-3 rounded-pill shadow">View Cast</a>
+        <a href="#scenes" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill shadow">View Scenes</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="scenes" class="container py-5 mt-5">
+    <h2 class="text-center mb-5">Visual Acts</h2>
+    <div id="playCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="scene-placeholder bg-scene-1">
+            <div class="text-center p-4">
+              <h3 class="text-white">Act I: The Athens Woods</h3>
+              <p>Hermia and Lysander flee into the enchanted forest.</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="scene-placeholder bg-scene-mid">
+            <div class="text-center p-4">
+              <h3 class="text-white">Act II: The Love Potion</h3>
+              <p>Puck mistakenly administers the potion to Lysander, causing chaos among the lovers.</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="scene-placeholder bg-scene-2">
+            <div class="text-center p-4">
+              <h3 class="text-white">Act III: The Titania's Bower</h3>
+              <p>The Queen of Fairies falls under a magical spell.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#playCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#playCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <section id="cast" class="container py-5 mb-5">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h2 class="mb-4">The Characters</h2>
+        <div class="accordion" id="shakespeareAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#char1">
+                Puck (The Prankster)
+              </button>
+            </h2>
+            <div id="char1" class="accordion-collapse collapse show" data-bs-parent="#shakespeareAccordion">
+              <div class="accordion-body">
+                Robin Goodfellow, a shrewd and knavish sprite who serves Oberon. He triggers the comedy by mistaking the
+                lovers.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#char2">
+                Hermia (The Lover)
+              </button>
+            </h2>
+            <div id="char2" class="accordion-collapse collapse" data-bs-parent="#shakespeareAccordion">
+              <div class="accordion-body">
+                A young woman of Athens, in love with Lysander. She defies her father's wishes to marry Demetrius.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#char3">
+                Oberon (The Fairy King)
+              </button>
+            </h2>
+            <div id="char3" class="accordion-collapse collapse" data-bs-parent="#shakespeareAccordion">
+              <div class="accordion-body">
+                King of the shadows. His jealousy over a changeling boy leads him to use the magical flower juice on
+                Titania.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5 offset-lg-1 mt-5 mt-lg-0">
+        <div class="p-5 border border-warning text-center rounded bg-black bg-opacity-25">
+          <h3 class="mb-3">Showtimes</h3>
+          <ul class="list-unstyled lead">
+            <li>Friday: 7:00 PM</li>
+            <li>Saturday: 2:00 PM & 8:00 PM</li>
+            <li>Sunday: 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 text-center border-top border-secondary">
+    <p class="small text-secondary"> 2026 Cadence</p>
+  </footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // Hide navbar on scroll down, show on scroll up
+    (function () {
+      let lastScroll = 0;
+      const nav = document.getElementById('mainNav');
+      window.addEventListener('scroll', () => {
+        const currentScroll = window.pageYOffset;
+        if (currentScroll > lastScroll && currentScroll > 80) {
+          nav.style.transform = 'translateY(-100%)';
+        } else {
+          nav.style.transform = 'translateY(0)';
+        }
+        lastScroll = currentScroll;
+      });
+    })();
+  </script>
+</body>
+
+</html>
